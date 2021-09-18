@@ -3,7 +3,6 @@
 ### Features as a System
 
 Generate a ranking of most valuable companies through several financial summaries such as income statement, balance sheet, cashflow, those types of financial summary will be called: IBC
-
 The system through IBC values will perform different financial equations, it will return a kind of punctuation and will be assigned to the company in order to generate the Ranking.
 
 Those Rankings will be spited by each one of followed topics:
