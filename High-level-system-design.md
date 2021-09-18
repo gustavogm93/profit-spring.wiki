@@ -1,6 +1,6 @@
 ## Goal/Objectives
 
-Features as a System
+### Features as a System
 
 Generate a ranking of most valuable companies through several financial summaries such as income statement, balance sheet, cashflow, those types of financial summary will be called: IBC
 
@@ -13,7 +13,7 @@ region
  company sector
  company industry. 
 
-As a User
+### As a User
 
 In the webApp the user will be able to choose different pricing plan which each of one will have different budgets and provide different benefits to the final user.
 
