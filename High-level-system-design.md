@@ -1,5 +1,7 @@
 ## Goal/Objectives
 
+Provide a suitable system architecture which would freely provide ranking of companies ordered by different financial equations
+
 ### Features as a System
 
 Generate a ranking of most valuable companies through several financial summaries such as income statement, balance sheet, cashflow, those types of financial summary will be called: IBC
